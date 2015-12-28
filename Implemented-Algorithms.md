@@ -1,7 +1,7 @@
 Algorithm | C | x86_64 | ARMv6 | ARMv7
 ---|---|---|---|---
 MD5 | yes | yes | yes | yes
-SHA1 | yes | no | yes | yes
+SHA1 | yes | yes | yes | yes
 SHA256 | yes | no | yes | no
 SHA512 | yes | no | yes | no
 Whirlpool | yes | no | no | no
